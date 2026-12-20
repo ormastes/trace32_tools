@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/ormastes/simple/release/1.0.0/assets/brand/simple-iceman.svg" width="72" alt="Simple"></p>
+
 # trace32_tools
 
 MCP servers, a CMM language server and an interactive CLI for [Lauterbach TRACE32](https://www.lauterbach.com/en/) debuggers, written in [Simple](https://github.com/ormastes/simple). They let AI assistants control debug sessions and analyze PRACTICE (`.cmm`) scripts over MCP (JSON-RPC 2.0, stdio).
