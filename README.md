@@ -53,6 +53,8 @@ Or in a project `.mcp.json`:
 
 `install.sh` downloads prebuilt binaries from GitHub Releases of `ormastes/simple` (`t32-v*` tags); check that a release exists before relying on it.
 
+Connection defaults come from `config/t32/t32_mcp.sdn` (looked up relative to the working directory) and can be overridden with `T32_DEFAULT_HOST`, `T32_DEFAULT_PORT`, `T32_RCL_HOST`, `T32_RCL_PORT` and `T32_BACKEND_PREFERENCE`.
+
 ## Example workflow (`t32_mcp`)
 
 ```
